@@ -1,0 +1,5 @@
+v 0.1.1
+d 'DATEDV': module for date string division
+
+f datedv.ado
+f datedv.sthlp
